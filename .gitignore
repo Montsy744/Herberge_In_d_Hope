@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Private legal notes
+INFORMATIONS_A_DEMANDER_A_L_ENTREPRISE.txt
+RAPPORT_JURIDIQUE_SITE.md
+
+
