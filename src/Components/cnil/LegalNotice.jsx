@@ -136,7 +136,7 @@ const LegalNotice = () => {
         <div className="legal-wrapper">
           <div className="legal-header">
             <h1 className="tangerine legal-title sectionTitle" id="titleLegal">
-              <span className="title span">Wettelike vermeldingn</span>
+              <span className="title span">Wettelijke vermeldingen</span>
               <span className="legal-title-fr">Mentions légales</span>
             </h1>
           </div>
@@ -145,9 +145,7 @@ const LegalNotice = () => {
             <h2>Éditeur du site</h2>
             <p>
               Ce site est édité par : <br />
-              <strong>Herberge In D'hope</strong><br />
-              Capital social : 7 500 €<br />
-              Numéro fiscal local : 478203979<br />
+              <strong>Herberge In D'Hope</strong><br />
               Responsable de la publication : Mme CLOET Lucie<br />
               Adresse email :{" "}
               <a href="mailto:herbergeindhope@yahoo.fr">herbergeindhope@yahoo.fr</a><br />
@@ -188,7 +186,7 @@ const LegalNotice = () => {
           <div className="legal-section">
             <h2>Données personnelles</h2>
             <p>
-              Les données personnelles éventuellement collectées (formulaire de contact, réservation, etc.) ne sont utilisées que dans le cadre des échanges avec le restaurant.<br />
+              Les données personnelles sont principalement échangées par téléphone ou par e-mail dans le cadre des demandes de réservation ou d'information. Elles ne sont pas enregistrées via un formulaire ou un système de réservation en ligne.<br />
               Conformément à la loi “Informatique et Libertés” et au RGPD, vous pouvez demander à consulter, modifier ou supprimer vos données en contactant :{" "}
               <a href="mailto:herbergeindhope@yahoo.fr">herbergeindhope@yahoo.fr</a>
             </p>
@@ -197,8 +195,8 @@ const LegalNotice = () => {
           <div className="legal-section">
             <h2>Cookies</h2>
             <p>
-              Ce site peut utiliser des cookies pour améliorer l’expérience utilisateur.<br />
-              Vous pouvez configurer leur utilisation via votre navigateur ou un bandeau de gestion des cookies.
+              Ce site ne déclare aucun cookie publicitaire, cookie de suivi ou traqueur d'analyse d'audience.<br />
+              Vous pouvez néanmoins configurer les cookies techniques ou tiers via les paramètres de votre navigateur.
             </p>
           </div>
 

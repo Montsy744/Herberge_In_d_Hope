@@ -186,7 +186,7 @@ const Footer = () => {
                         </div>
                     </div>
                     <div className="right">
-                        <p>© 2025 Herberge In d'Hope. Tous droits réservés.</p>
+                        <p>© 2026 Herberge In d'Hope. Tous droits réservés.</p>
                     </div>
                 </div>
                 <div className="footer-container-bottom">

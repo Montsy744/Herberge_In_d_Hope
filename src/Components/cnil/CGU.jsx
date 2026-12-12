@@ -149,41 +149,42 @@ const CGU = () => {
           </div>
 
           <p className="cgu-intro">
-            En accédant au site de l'<strong>Herberge In D'hope</strong>, vous acceptez les présentes conditions générales d’utilisation dans leur intégralité[cite: 1].
+            En accédant au site de l'<strong>Herberge In D'Hope</strong>, vous acceptez les présentes conditions générales d’utilisation dans leur intégralité.
+            Dernière mise à jour : 12 décembre 2026.
           </p>
 
           <div className="cgu-section">
             <h2>Objet du site</h2>
             <p>
-              Le site a pour but de fournir des informations sur l'établissement et son histoire, de présenter les prestations proposées (traiteur, événements, espaces) ainsi que les informations pratiques du restaurant[cite: 1].
+              Le site a pour but de fournir des informations sur l'établissement et son histoire, de présenter les prestations proposées (traiteur, événements, espaces) ainsi que les informations pratiques du restaurant.
             </p>
           </div>
 
           <div className="cgu-section">
             <h2>Accès au site</h2>
             <p>
-              Le site est accessible gratuitement 24h/24 et 7j/7[cite: 1]. L’éditeur se réserve toutefois le droit d’interrompre momentanément l’accès pour des raisons de maintenance technique ou de mise à jour[cite: 1].
+              Le site est accessible gratuitement. L’éditeur se réserve toutefois le droit d’interrompre momentanément l’accès pour des raisons de maintenance technique ou de mise à jour.
             </p>
           </div>
 
           <div className="cgu-section">
             <h2>Responsabilité</h2>
             <p>
-              L’éditeur met tout en œuvre pour diffuser des informations exactes et à jour[cite: 1]. Néanmoins, il ne saurait être tenu responsable en cas d’erreurs typographiques, d’interruptions de service ou d’anomalies indépendantes de sa volonté[cite: 1].
+              L’éditeur met tout en œuvre pour diffuser des informations exactes et à jour. Néanmoins, il ne saurait être tenu responsable en cas d’erreurs typographiques, d’interruptions de service ou d’anomalies indépendantes de sa volonté.
             </p>
           </div>
 
           <div className="cgu-section">
             <h2>Propriété intellectuelle</h2>
             <p>
-              L’ensemble du contenu présent sur ce site (textes, visuels, photographies, logo) est la propriété exclusive de l'Herberge In D'hope[cite: 1]. Toute reproduction ou réutilisation sans autorisation préalable est interdite[cite: 1].
+              L’ensemble du contenu présent sur ce site (textes, visuels, photographies, logo) est la propriété de l'Herberge In D'Hope. Toute reproduction ou réutilisation commerciale sans autorisation préalable est interdite.
             </p>
           </div>
 
           <div className="cgu-section">
             <h2>Modifications</h2>
             <p>
-              L’éditeur se réserve le droit de modifier les présentes CGU à tout moment afin de les adapter aux évolutions du site[cite: 1].
+              L’éditeur se réserve le droit de modifier les présentes CGU à tout moment afin de les adapter aux évolutions du site.
             </p>
           </div>
 

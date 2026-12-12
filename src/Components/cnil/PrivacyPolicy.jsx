@@ -143,14 +143,15 @@ const PrivacyPolicy = () => {
         <div className="privacy-wrapper">
           <div className="privacy-header">
             <h1 className="tangerine privacy-title sectionTitle" id="titlePrivacy">
-              <span className="title span">Vertrouwensbeleid</span>
+              <span className="title span">Privacybeleid</span>
               <span className="privacy-title-fr">Politique de confidentialité</span>
             </h1>
           </div>
 
           <p className="privacy-intro">
-            Le site de l'<strong>Herberge In D'hope</strong> est un site vitrine purement statique. 
-            Nous respectons votre vie privée et veillons à une transparence totale concernant l'absence de collecte de données.
+            Le site de l'<strong>Herberge In D'Hope</strong> est un site vitrine purement statique.
+            Nous respectons votre vie privée. Le site ne recueille aucune donnée personnelle par un formulaire ou un système de réservation en ligne.
+            Dernière mise à jour : 12 décembre 2026.
           </p>
 
           <div className="privacy-section">
