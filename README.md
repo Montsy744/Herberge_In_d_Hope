@@ -2,7 +2,7 @@
 
 Site vitrine de l'Herberge In d'Hope, un établissement de restauration et de réception situé à Volckerinckhove, dans le Nord. Le site présente l'auberge, ses espaces, ses prestations et son univers culinaire, et permet aux visiteurs de prendre contact pour préparer une réception ou une réservation.
 
-**Site en ligne :** [herberge-in-d-hope.vercel.app](https://herberge-in-d-hope.vercel.app)
+**Site en ligne :** [www.herbergeindhope.com](https://www.herbergeindhope.com/)
 
 ## Présentation
 
