@@ -210,7 +210,7 @@ const Hero = () => {
             <div className="noisy" />
             <img
               src="/img/convivialité_Hero_Section.jpg"
-              alt="image de l'intérieure du restaurant"
+              alt="Intérieure du restaurant"
             />
           </div>
 
@@ -219,7 +219,7 @@ const Hero = () => {
               <span>Velekommen</span>
             </p>
             <p className="tangerineFontxl" id="titleHero">
-              Herberge in d'Hope
+              Herberge in D'Hope
             </p>
           </div>
 
